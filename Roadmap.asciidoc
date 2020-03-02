@@ -37,6 +37,8 @@ The goal is to have a new minor community release every month.
 * Documentation for all components
 * Getting started experience
 * Task Console for end-users to interact with assigned tasks.
+* Operator to provision Keycloak for SSO (only deployment, no configuration details)
+* Job Service authentication using Keycloak
 
 = Older releases
 
@@ -47,10 +49,8 @@ The goal is to have a new minor community release every month.
 ### Main themes of the release 
 
 * Operator to provision jobs service
-* Operator to provision Keycloak for SSO (only deployment, no configuration details)
 * Operator to register generated protobuf files for services with persistence enabled into Data Index Service
 * Job Service integration with Data Index Service, including searching capabilities using GraphQL to retrieve Job details.
-* Job Service authentication using Keycloak
 * Prediction service for user tasks (SMILE based implementation)
 * Enhancements for user tasks handling to enforce authorization whenever task has any assignments
 

@@ -4,20 +4,6 @@ Our roadmap tries to give a high-level overview of our plans for upcoming Kogito
 
 The goal is to have a new minor community release every month.
 
-# 0.7.0
-
-## Release date - mid-January 2020
-
-### Main themes of the release 
-
-* Operator to provision jobs service
-* Operator to provision Keycloak for SSO (only deployment, no configuration details)
-* Operator to register generated protobuf files for services with persistence enabled into Data Index Service
-* Job Service integration with Data Index Service, including searching capabilities using GraphQL to retrieve Job details.
-* Job Service authentication using Keycloak
-* Prediction service for user tasks (SMILE based implementation)
-* Enhancements for user tasks handling to enforce authorization whenever task has any assignments
-
 # 0.8.0
 
 ## Release date - mid-February 2020
@@ -34,6 +20,13 @@ The goal is to have a new minor community release every month.
 * Support declaring Rule Units using declared type syntax
 * Support configuring Rule Units using properties
 
+
+# 0.9.0
+
+## Release date - late-March 2020
+
+### Main themes of the release 
+
 # 1.0.0
 
 ## Release date - first half of 2020
@@ -45,8 +38,21 @@ The goal is to have a new minor community release every month.
 * Getting started experience
 * Task Console for end-users to interact with assigned tasks.
 
-
 = Older releases
+
+# 0.7.0
+
+## Release date - mid-January 2020
+
+### Main themes of the release 
+
+* Operator to provision jobs service
+* Operator to provision Keycloak for SSO (only deployment, no configuration details)
+* Operator to register generated protobuf files for services with persistence enabled into Data Index Service
+* Job Service integration with Data Index Service, including searching capabilities using GraphQL to retrieve Job details.
+* Job Service authentication using Keycloak
+* Prediction service for user tasks (SMILE based implementation)
+* Enhancements for user tasks handling to enforce authorization whenever task has any assignments
 
 # 0.6.0
 

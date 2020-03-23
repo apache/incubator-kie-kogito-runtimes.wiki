@@ -1,6 +1,8 @@
 Variable tagging allows developers to hint Kogito for extra behaviour to a specific process variable. Tags can be used by Kogito during the code generation phase or at runtime. Tags are simple String values that are added as metadata to a specific variable. A process instance variable can have multiple tags associated with it, although you might need to consider the implications of using certain tags. For instance, tagging a variable as _internal_ and _required_ is not recommended.
 By default, Kogito runtime supports a few out-of-the-box tags, but you're not limited to those. You can also create your own.
 
+NOTE: If a process variable has no tag assigned to it, it will be considered as _input_ and _output_.
+
 # Out of the box tags
 
 ## Possible values:

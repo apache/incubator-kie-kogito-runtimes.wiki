@@ -71,7 +71,7 @@ Kogito comes with base coverage for processes and rules evaluation. These can be
 
 ### Add dependencies
 
-Add following dependency to your project pom.xml
+Add the following dependency to your project pom.xml
 
 [source, xml]
 ----

@@ -6,7 +6,7 @@ NOTE: If a process variable has no tag assigned to it, Kogito will consider it a
 ## Out-of-the-box tags
 
 ### Possible values:
-* **internal** - A process variable tagged as _internal_ is not be exposed in the REST model and is considered an internal variable. For instance, you can use intermediate variables that help hold some state during the execution of the process but are not part of the domain.
+* **internal** - A process variable tagged as _internal_ is not exposed in the REST model and is considered an internal variable. For instance, you can use intermediate variables that help hold some state during the execution of the process but are not part of the domain.
 * **required** - A process variable tagged as _required_, instructs the Kogito engine that once starting a new instance, this variable must be supplied. Otherwise, a +VariableViolationException+ is thrown.
 * **readonly** - A process variable tagged as _readonly_, can only be set once during the process instance execution. If at any time, there is an attempt to change its value, a +VariableViolationException+ is thrown.
 * **input** - A process variable tagged as _input_, instructs the Kogito engine that this variable should not be exposed in the return data model. That means, for instance, that the value of a given variable would not be seen in the return data via REST.

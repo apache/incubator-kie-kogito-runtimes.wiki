@@ -3,6 +3,10 @@ By default, Kogito runtime supports a few out-of-the-box tags, but you're not li
 
 NOTE: If a process variable has no tag assigned to it, it will be considered as _input_ and _output_.
 
+
+NOTE: Before this can be used, make sure that Kogito Job Service is started and the configuration given above is valid for its location.
+
+
 # Out of the box tags
 
 ## Possible values:

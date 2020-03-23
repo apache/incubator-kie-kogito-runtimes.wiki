@@ -3,14 +3,16 @@ By default, Kogito runtime supports a few out-of-the-box tags, but you're not li
 
 NOTE: If a process variable has no tag assigned to it, Kogito will consider it as _input_ and _output_.
 
-## Out of the box tags
+## Out-of-the-box tags
 
 ### Possible values:
-* **internal** - Make variable to not be exposed in the model and consider as process instance internal variable
-* **required** - requires to be given to start a process instance
-* **readonly** - can be set only once
-* **input** - marks a given variable as an input of the process and by that not exposed in the returned data model
-* **output** - marks a given variable as output and thus not expecting it on starting and will be included in the returned data model
-* **business-relevant** - marks a tag as a value that is somehow relevant for business
-* **tracked** - marks a tag to be tracked for changes
+* **internal** - A process variable tagged as _internal_ is not be exposed in the REST model and is considered an internal variable. For instance, you can use intermediate variables that help hold some state during the execution of the process but are not part of the domain.
+* **required** - A process variable tagged as _required_, instructs the Kogito engine that once starting a new instance, this variable must be supplied. Otherwise, a +VariableViolationException+ is thrown.
+* **readonly** - A process variable tagged as _readonly_, can only be set once during the process instance execution. If at any time, there is an attempt to change its value, a +VariableViolationException+ is thrown.
+* **input** - A process variable tagged as _input_, instructs the Kogito engine that this variable should not be exposed in the return data model. That means, for instance, that the value of a given variable would not be seen in the return data via REST.
+* **output** - A process variable tagged as _output_, instructs the Kogito engine that this variable should be used as output and thus not expecting it on starting and will be included in the returned data model.
+* **business-relevant** - A process variable tagged as _business-relevant_, marks a tag as a value that is somehow relevant for business. This can be useful for monitoring purpose, or giving a hint for another application that this variable is relevant. This information will, along with other variables, be visible for querying using the Data Index service once https://issues.redhat.com/browse/KOGITO-1037[KOGITO-1037] is implemented.
+* **tracked** - A process variable tagged as _tracked_, instructs the Kogito runtime to emit events any time there is a change in the value of this variable. Events are published to topic _kogito-variables-events_, where you can get access to the previous and new value. For more information on how to publish these events, please visit https://github.com/kiegroup/kogito-runtimes/wiki/Configuration#enable-runtime-events[Kogito runtime events]
 
+## Custom tags
+As a developer, you can add any String as a tag for a process instance variable. Although it does not affect the Kogito execution, it allows that this information is then available via the Data Index service for querying once https://issues.redhat.com/browse/KOGITO-1037[KOGITO-1037] is implemented.    

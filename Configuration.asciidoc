@@ -86,8 +86,8 @@ Add following dependency to your project pom.xml
 
 Depending on capabilities of Kogito used in the service you might register either or both of the following listeners
 
-* `org.kie.addons.monitoring.process.PrometheusProcessEventListener`
-* `org.kie.addons.monitoring.rule.PrometheusMetricsDroolsListener`
+* `org.kie.kogito.monitoring.process.PrometheusProcessEventListener`
+* `org.kie.kogito.monitoring.rule.PrometheusMetricsDroolsListener`
 
 To enable process related metrics create ProcessEventListenerConfig class or add the Prometheus listener (`org.kie.addons.monitoring.process.PrometheusProcessEventListener`) to already existing config class.
 

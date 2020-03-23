@@ -104,3 +104,16 @@ Aborts active process instance via `HTTP GET` operation
 `/management/processes/{processid}/instances/{processInstanceId}/nodeInstances`
 
 Replace `processId` and `processInstanceId` with actual values matching your environment.
+
+## Enabling Process Instance Management add-on
+
+Add the following dependency to your project pom.xml
+
+[source, xml]
+----
+<dependency>
+  <groupId>org.kie.kogito</groupId>
+  <artifactId>process-management-addon</artifactId>
+  <version>${kogito.version}</version>
+</dependency>
+----

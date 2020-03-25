@@ -1,7 +1,7 @@
 Variable tagging allows developers to hint Kogito for extra behaviour to a specific process variable. Tags can be used by Kogito during the code generation phase or at runtime. Tags are simple String values that are added as metadata to a specific variable. A process instance variable can have multiple tags associated with it, although you might need to consider the implications of using certain tags. For instance, tagging a variable as _internal_ and _required_ is not recommended.
 By default, Kogito runtime supports a few out-of-the-box tags, but you're not limited to those. You can also create your own.
 
-NOTE: If a process variable has no tag assigned to it, Kogito will consider it as _input_ and _output_.
+NOTE: If a process variable has no tag assigned to it, Kogito will consider it as having both tags: _input_ and _output_.
 
 ## Out-of-the-box tags
 
@@ -15,4 +15,4 @@ NOTE: If a process variable has no tag assigned to it, Kogito will consider it a
 * **tracked** - A process variable tagged as _tracked_, instructs the Kogito runtime to emit events any time there is a change in the value of this variable. Events are published to topic _kogito-variables-events_, where you can get access to the previous and new value. For more information on how to publish these events, please visit https://github.com/kiegroup/kogito-runtimes/wiki/Configuration#enable-runtime-events[Kogito runtime events]
 
 ## Custom tags
-As a developer, you can add any String as a tag for a process instance variable. Although it does not affect the Kogito execution, it allows that this information is then available via the Data Index service for querying once https://issues.redhat.com/browse/KOGITO-1037[KOGITO-1037] is implemented.    
+As a developer, you can add any String as a tag for a process instance variable. Although it does not affect the Kogito execution, it allows that this information is then available via https://github.com/kiegroup/kogito-runtimes/wiki/Configuration#registering-event-listeners[Process event listeners].    

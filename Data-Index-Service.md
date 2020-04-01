@@ -454,3 +454,10 @@ message ProcessInstanceMeta {
 }
 ```
 
+### Changing log level
+
+In case you need to change the log level for the Data Index service, here is how you can adjust the command line arguments, example:
+
+```
+java -Dquarkus.log.console.level=DEBUG -Dquarkus.log.category.\"org.kie.kogito\".min-level=DEBUG -Dquarkus.log.category.\"org.kie.kogito\".level=DEBUG -jar target/data-index-service-8.0.0-SNAPSHOT-runner.jar
+```

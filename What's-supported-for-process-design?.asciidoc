@@ -17,6 +17,11 @@ requirements not all BPMN2 constructs are supported at the moment. They are bein
 |Message
 |Message start event allows to instantiate new process instance based on incoming message, message data input is required
 |0.2.0
+
+|Timer
+|Timer start event allows to instantiate new process instance based on a timer expression.
+|0.9.0
+
 |===
 
 == End events

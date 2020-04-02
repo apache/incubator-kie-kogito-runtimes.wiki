@@ -94,12 +94,33 @@ All Infinispan configuration like the servers address list, authentication, etc,
 
 {sp} +
 
+### Messaging
+
+Jobs Service publish events for each job state transition to a topic, in this way any application could subscribe to
+this topic to receive information of jobs and the state it was transitioned. Inside Kogito architecture, Data-Index
+service is subscribed to the jobs topic, indexing the jobs with their current, in this way the all jobs can be fetched
+directly in the Data-Index.
+
+#### Apache Kafka
+The current supported message broker is Apache Kafka.
+
+##### Apache Kafka Configuration
+
+To enable Kafka messaging, you should use a specific Quarkus profile `events-support` that could be
+set either using `-D` option during the startup `-Dquarkus.profile=events-support` or an environment
+variable `QUARKUS_PROFILE=events-support`.
+The Kafka bootstrap server can be set on the default Quarkus standard `-Dmp.messaging.outgoing
+.kogito-job-service-job-status-events.bootstrap.servers={server address}`. Other configurations like the topic name,
+can be set in the same way according to the <<configuration_properties>>.
+
+{sp} +
 
 ### API documentation
 
 The current API documentation is based on Swagger, and the service has an embedded UI available at
 {url-job-service}/swagger-ui/[{url-job-service}/swagger-ui]
 
+[#configuration_properties]
 ## Configuration properties
 
 Regardless of the runtime being used following are the configuration properties that can be set, otherwise the default values are going to be used.
@@ -109,20 +130,30 @@ Regardless of the runtime being used following are the configuration properties 
 
 |Name |Description |Value |Default
 
-|`kogito.jobs-service.persistence`
+|kogito.jobs-service.persistence
 |Identifies whe persistence mechanism used by the service.
 |in-memory, infinispan
 |in-memory
 
-|`kogito.jobs-service.backoffRetryMillis`
+|kogito.jobs-service.backoffRetryMillis
 |Retry backoff time in milliseconds between the job execution attempts, in case of execution failure.
 |long
 |1000
 
-|`kogito.jobs-service.maxIntervalLimitToRetryMillis`
+|kogito.jobs-service.maxIntervalLimitToRetryMillis
 |Maximum interval in milliseconds when retrying to execute jobs, in case of failures.
 |long
 |60000
+
+|mp.messaging.outgoing.kogito-job-service-job-status-events.bootstrap.servers
+|Kafka bootstrap servers address with the port used to publish events
+|string
+|localhost:9092
+
+|mp.messaging.outgoing.kogito-job-service-job-status-events.topic
+|Topic name where the events will be published
+|string
+|kogito-jobs-events
 
 |===
 

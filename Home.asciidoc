@@ -1,4 +1,4 @@
-*IMPORTANT*: This Kogito wiki is deprecated. To contribute to Kogito documentation, see the `master-kogito` branch of the https://github.com/kiegroup/kie-docs/tree/master-kogito[`kie-docs`] repository in GitHub.
+*IMPORTANT: This Kogito wiki is deprecated.* To contribute to Kogito documentation, see the `master-kogito` branch of the https://github.com/kiegroup/kie-docs/tree/master-kogito[`kie-docs`] repository in GitHub.
 
 image::https://design.jboss.org/kogito/logo/final/PNG/kogito_logo_rgb_color_horizontal_default_1280px.png[Kogito logo]
 

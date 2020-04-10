@@ -1,3 +1,5 @@
+> *IMPORTANT: This Kogito wiki is deprecated.* For the latest Kogito documentation, see the https://docs.jboss.org/kogito/release/latest/html_single/[Kogito documentation] page. To contribute to Kogito documentation, see the `master-kogito` branch of the https://github.com/kiegroup/kie-docs/tree/master-kogito[`kie-docs`] repository in GitHub.
+
 = Overview
 
 Kogito supports (since version 0.3.0) a runtime persistence for workflows. That allows users to configure key value based storage backed by https://infinispan.org[Infinispan] to persist data (including active nodes and process instance variables) to preserve it across restarts.

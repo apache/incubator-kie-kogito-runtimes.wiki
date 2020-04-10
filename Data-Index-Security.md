@@ -1,3 +1,5 @@
+> **IMPORTANT: This Kogito wiki is deprecated.** For the latest Kogito documentation, see the [Kogito documentation](https://docs.jboss.org/kogito/release/latest/html_single/) page. To contribute to Kogito documentation, see the `master-kogito` branch of the [`kie-docs`](https://github.com/kiegroup/kie-docs/tree/master-kogito) repository in GitHub.
+
 Data index service can use quarkus OpenID Connect Adapter to enable security using bearer token authorization,
 where these tokens are issued by OpenId Connect and OAuth 2.0 compliant Authorization Servers such as Keycloak.
 

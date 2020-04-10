@@ -1,4 +1,4 @@
-> **IMPORTANT: This Kogito wiki is deprecated.** For the latest Kogito documentation, see the https://docs.jboss.org/kogito/release/latest/html_single/[Kogito documentation] page. To contribute to Kogito documentation, see the `master-kogito` branch of the https://github.com/kiegroup/kie-docs/tree/master-kogito[`kie-docs`] repository in GitHub.
+> **IMPORTANT: This Kogito wiki is deprecated.** For the latest Kogito documentation, see the [Kogito documentation](https://docs.jboss.org/kogito/release/latest/html_single/) page. To contribute to Kogito documentation, see the `master-kogito` branch of the [`kie-docs`](https://github.com/kiegroup/kie-docs/tree/master-kogito) repository in GitHub.
 
 Looking for slides to present about Kogito?
 * 1-slide overview

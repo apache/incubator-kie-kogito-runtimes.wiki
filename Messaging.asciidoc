@@ -1,3 +1,5 @@
+> *IMPORTANT: This Kogito wiki is deprecated.* For the latest Kogito documentation, see the https://docs.jboss.org/kogito/release/latest/html_single/[Kogito documentation] page. To contribute to Kogito documentation, see the `master-kogito` branch of the https://github.com/kiegroup/kie-docs/tree/master-kogito[`kie-docs`] repository in GitHub.
+
 Messaging that can be both input and output of the process execution. 
 
 image::https://github.com/mswiderski/kogito-quickstarts/blob/master/kogito-kafka-quickstart-quarkus/docs/images/process.png[Message based process image]

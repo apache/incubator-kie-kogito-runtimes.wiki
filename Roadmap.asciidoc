@@ -1,3 +1,5 @@
+*IMPORTANT: This Kogito wiki is deprecated.* To contribute to Kogito documentation, see the `master-kogito` branch of the https://github.com/kiegroup/kie-docs/tree/master-kogito[`kie-docs`] repository in GitHub.
+
 Our roadmap tries to give a high-level overview of our plans for upcoming Kogito releases in the community.  More details are tracked in https://issues.redhat.com/projects/KOGITO/summary[our JIRA project].
 
 = Upcoming releases
